@@ -14,6 +14,12 @@ This file records changes to the tracker itself: its policies, files, correction
 - `METHODOLOGY.md`, which explains what the tracker watches, how it reads commits, what counts as ranking-relevant, how claims are pinned to exact lines, how facts, guesses and recommendations are labeled, how review and corrections work, and what the tracker cannot see ([PR 7]).
 - A "Current key weights" table in the README, with the `home-mixer` and `vm-ranker` defaults side by side, each value linked to its exact lines at a pinned upstream commit. The same values are in `latest.json` under a new `weights` field; the existing fields are unchanged ([PR 7]).
 - `.editorconfig`, `.markdownlint.jsonc` and `.pre-commit-config.yaml`, so Markdown, JSON and YAML can be checked locally, and sections in `CONTRIBUTING.md` on running the checks and on semantic line breaks ([PR 7]).
+- `feed.xml`, an Atom feed of every entry, newest first, linked from the README. Each new entry adds an item in the same pull request ([PR 8]).
+- A one-sentence `summary` field in entry front matter, used for the feed. It was added to the two existing entries; their text is unchanged ([PR 8]).
+- `GLOSSARY.md`, plain-words definitions of the terms used in entries, linked from the README, `METHODOLOGY.md` and `TEMPLATE.md` ([PR 8]).
+- Decision records in `docs/decisions/`: keeping GitHub Actions off (and so not using GitHub Pages), a pull request for every change, licensing, tracking both weight copies, and date-based versions ([PR 8]).
+- Monthly rollups: `ROLLUP_TEMPLATE.md`, the file name `entries/YYYY-MM-DD-rollup-YYYY-MM.md`, and a section in `METHODOLOGY.md`. The first rollup will cover December 2026 ([PR 8]).
+- An XML syntax check in `.pre-commit-config.yaml`, and a pull request checklist item for the feed ([PR 8]).
 
 ### Changed
 
@@ -62,3 +68,4 @@ First release. The repository launched on 2026-12-03 with a baseline entry and p
 [PR 5]: https://github.com/CtrlStackOnX/x-algorithm-tracker/pull/5
 [PR 6]: https://github.com/CtrlStackOnX/x-algorithm-tracker/pull/6
 [PR 7]: https://github.com/CtrlStackOnX/x-algorithm-tracker/pull/7
+[PR 8]: https://github.com/CtrlStackOnX/x-algorithm-tracker/pull/8

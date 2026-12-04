@@ -1,5 +1,6 @@
 ---
 title: "<short, plain-language title>"
+summary: "<one-sentence takeaway in plain words; used in feed.xml>"
 date: YYYY-MM-DD            # date the entry was written (America/New_York)
 source: repo                # repo | xopensource
 source_links:
@@ -13,6 +14,8 @@ confidence: high            # high | medium | low
 
 # \<Title\>
 
+<!-- For a monthly rollup, use ROLLUP_TEMPLATE.md instead. -->
+
 <!-- Optional. Include when an existing entry is corrected.
 Updated YYYY-MM-DD: what changed and why.
 -->
@@ -21,7 +24,8 @@ Updated YYYY-MM-DD: what changed and why.
 
 Facts only. Every claim cites evidence: a commit or compare link, the file path, and the exact
 changed lines (short excerpts in code blocks). For an @XOpenSource post, link the post and quote
-the relevant words.
+the relevant words. Use the terms as defined in [GLOSSARY.md](GLOSSARY.md); if a new term is
+needed, add it there in the same pull request.
 
 ## Why it matters for ranking (interpretation)
 

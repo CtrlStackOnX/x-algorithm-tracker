@@ -4,6 +4,8 @@ This page explains how the tracker decides what to write, how it backs up what i
 It is background reading, not a set of steps.
 To send a correction or help with a change, see [CONTRIBUTING.md](CONTRIBUTING.md).
 For the shape of an entry, see [TEMPLATE.md](TEMPLATE.md).
+Terms such as *head*, *in-network* and *feature switch* are defined in [GLOSSARY.md](GLOSSARY.md).
+The reasons behind the main choices described here are recorded in [docs/decisions/](docs/decisions/README.md).
 
 ## What the tracker watches
 
@@ -130,12 +132,28 @@ The same values are in `latest.json` under `weights`, for scripts.
 The table lists the plain per-signal weights only.
 Boosts, out-of-network factors and video-carousel parameters are separate and are not in it.
 
+## Monthly rollups
+
+On the first business day of each month (a weekday that is not a US federal holiday), the tracker publishes a rollup of the previous month's entries.
+A rollup is an entry with `source: rollup`, named `entries/YYYY-MM-DD-rollup-YYYY-MM.md`, where the first date is the day it was written and the last part is the month it covers.
+It follows [ROLLUP_TEMPLATE.md](ROLLUP_TEMPLATE.md).
+
+A rollup adds no new facts.
+It groups the month's changes by theme, links every claim to the entry it came from, notes any weight changes and corrections, and then gives its own interpretation and recommendations, labeled as such.
+Its confidence is never higher than that of the entries it relies on.
+A month with no entries still gets a short rollup that says so.
+The first rollup will cover December 2026, since the tracker started on 2026-12-03.
+
 ## Review and publishing
 
 Each entry is published as its own pull request, from a branch named `entry/<date>-<slug>`, and squash-merged into `main`.
 This is a one-maintainer project, and the pull request does not wait for a second person.
 There is no approval step before an entry goes live.
 The pull request is the public record: what changed, when, and why.
+The reasons for this setup are in [decision 0002](docs/decisions/0002-pull-request-per-change.md).
+
+Each new entry, including a rollup, also adds an item to the Atom feed, [`feed.xml`](feed.xml), in the same pull request.
+The item's summary is the entry's one-line `summary` from its front matter.
 
 Review happens afterward.
 The maintainer and any reader can read what was published, and mistakes are fixed through the corrections process below.
@@ -168,7 +186,7 @@ Here is what that means in practice.
 - **The weights exist in two copies.**
   `home-mixer/params/param.rs` and `vm-ranker/params.rs` both define them, and they differ, for example like is 0.708 in one and 0.5 in the other.
   The `vm-ranker` copy only computes scores when `ComputeValueModel` is on, and its default is off ([L295-L300](https://github.com/xai-org/x-algorithm/blob/e7afa63da5c74739873b29ba8eda293a731f5d78/vm-ranker/params.rs#L295-L300)).
-  Which copy serves live traffic is unknown, so the tracker shows both and does not pick one.
+  Which copy serves live traffic is unknown, so the tracker shows both and does not pick one ([decision 0004](docs/decisions/0004-track-both-weight-copies.md)).
   The 2026-12-04 entry once quoted the `vm-ranker` copy as if it were the headline defaults; that was corrected and is the first item in the [corrections log](CORRECTIONS.md).
 - **Weights are not counts.**
   Upstream's own comment in `param.rs` warns against reading weight ratios as "one report cancels N likes", because the weights apply to predicted probabilities, not raw counts.
