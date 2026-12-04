@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem (private)
+    url: https://github.com/CtrlStackOnX/x-algorithm-tracker/security/advisories/new
+    about: Use private vulnerability reporting. Please do not open a public issue for a security problem.
+  - name: How the tracker works
+    url: https://github.com/CtrlStackOnX/x-algorithm-tracker#readme
+    about: Read how entries are written, how to follow the tracker, and the disclaimer.
+  - name: How corrections are handled
+    url: https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/CORRECTIONS.md
+    about: Read the corrections policy and the log of past corrections before you report an error.

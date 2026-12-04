@@ -1,0 +1,51 @@
+name: Factual correction
+description: Report a mistake in an entry, such as a wrong value, a wrong reading of the code, or a broken or unpinned link.
+title: "[Correction]: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep this tracker accurate. This form is for factual errors in an entry. See [CORRECTIONS.md](https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/CORRECTIONS.md) for how corrections are handled.
+
+        - For a security problem, do not use this form. [Report it privately](https://github.com/CtrlStackOnX/x-algorithm-tracker/security/advisories/new).
+        - This tracker describes the **published** open-source code. It cannot confirm how the live feed behaves.
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: Link to the entry that contains the error.
+      placeholder: "https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-04-repo-engagement-bait-heads-excluded.md"
+    validations:
+      required: true
+  - type: input
+    id: upstream-code
+    attributes:
+      label: Upstream code, pinned to a commit
+      description: Link the exact lines in xai-org/x-algorithm at a full commit SHA, with line anchors. A branch name such as main can change, so it cannot be checked later.
+      placeholder: "https://github.com/xai-org/x-algorithm/blob/<full-commit-sha>/path/to/file.rs#L10-L20"
+    validations:
+      required: true
+  - type: textarea
+    id: what-is-wrong
+    attributes:
+      label: What is wrong
+      description: Quote the sentence or value in the entry, and say what the code shows instead.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested-fix
+    attributes:
+      label: Suggested fix
+      description: What should the entry say instead?
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Before you submit
+      options:
+        - label: This is about the published upstream code, not a claim about how the live feed behaves.
+          required: true
+        - label: I agree to follow this project's [Code of Conduct](https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/CODE_OF_CONDUCT.md).
+          required: true

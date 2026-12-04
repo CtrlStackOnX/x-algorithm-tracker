@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this tracker in your work, please cite it using the metadata in this file."
+type: dataset
+title: "X Algorithm Tracker"
+abstract: >-
+  An unofficial, independent tracker of the open-source For You ranking code
+  that X publishes at xai-org/x-algorithm. Each dated entry explains one
+  ranking-relevant change in plain words, with links to the exact lines at a
+  pinned upstream commit, facts labeled separately from interpretation, and
+  what to do differently. It is not affiliated with or endorsed by X Corp. or xAI.
+authors:
+  - name: "ctrl_stack"
+repository-code: "https://github.com/CtrlStackOnX/x-algorithm-tracker"
+url: "https://github.com/CtrlStackOnX/x-algorithm-tracker"
+license: CC-BY-4.0
+version: "2026.12.04"
+date-released: "2026-12-04"
+keywords:
+  - x-algorithm
+  - twitter-algorithm
+  - recommendation-system
+  - ranking
+  - changelog
+  - open-source
+  - algorithm-tracker

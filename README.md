@@ -25,15 +25,19 @@ words, for small creators and developers.
 
 ## Repo layout
 
-```
+```text
 README.md          this file, with the Entries index
 TEMPLATE.md        the template every entry follows
+CHANGELOG.md       changes to the tracker itself (not entries)
 CONTRIBUTING.md    how entries are written and how to send a correction
 CORRECTIONS.md     how errors are reported and the corrections log
+CODE_OF_CONDUCT.md community standards (Contributor Covenant 3.0)
 SECURITY.md        how to report a problem
+CITATION.cff       how to cite this repository
 LICENSE            CC BY 4.0 for writeups in this repo
 latest.json        {"updated", "latest_entry", "upstream_sha"} for cheap change detection
 entries/           one markdown file per entry
+.github/           issue forms, pull request template, CODEOWNERS, social preview
 ```
 
 Entry file names: `entries/YYYY-MM-DD-<source>-<short-slug>.md`, where `<source>` is `repo` or
@@ -50,7 +54,9 @@ matters for ranking (interpretation), What to do differently, Confidence.
   <https://raw.githubusercontent.com/CtrlStackOnX/x-algorithm-tracker/main/latest.json>
 - To see raw upstream activity yourself:
   <https://github.com/xai-org/x-algorithm/commits/main.atom>
-- Questions or corrections: open an issue.
+- Questions or corrections: [open an issue](https://github.com/CtrlStackOnX/x-algorithm-tracker/issues/new/choose). See [CORRECTIONS.md](CORRECTIONS.md) for how corrections are handled.
+- To see what changed in the tracker itself (policies, files, process), read [CHANGELOG.md](CHANGELOG.md). New algorithm entries are listed under Entries below.
+- Everyone taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md). To help, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Entries
 
@@ -70,6 +76,12 @@ treat everything here as a reading of the published code, not a guarantee of how
 behaves. Code excerpts are short quotes from the Apache-2.0 licensed upstream repository, with
 links to the source.
 
+## How to cite
+
+To cite this tracker, use the **Cite this repository** button in the sidebar, or the metadata in [CITATION.cff](CITATION.cff).
+
 ## License
 
-Writeups in this repository are licensed under [CC BY 4.0](LICENSE). Quoted code excerpts remain under the Apache License 2.0 of the upstream [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) repository.
+Writeups in this repository are licensed under [CC BY 4.0](LICENSE). Quoted code excerpts remain under the Apache License 2.0 of the upstream [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) repository. [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) is adapted from the Contributor Covenant 3.0 and remains under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+SPDX-License-Identifier: CC-BY-4.0
