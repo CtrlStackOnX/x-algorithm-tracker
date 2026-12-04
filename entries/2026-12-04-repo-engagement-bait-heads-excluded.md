@@ -17,6 +17,8 @@ Upstream commit [`e7afa63d`](https://github.com/xai-org/x-algorithm/commit/e7afa
 serving infrastructure (embedding tables, checkpoint storage, CUDA and attention kernels) that does
 not change ranking. The ranking-relevant parts are below.
 
+Updated 2026-12-04: Clarified that the 0.5 / 2.0 / 0.3 figures are the vm-ranker copy of the weights, not the home-mixer headline defaults, and that share-via-copy-link (20.0) is the largest published weight, not reply.
+
 ## What changed
 
 ### 1. The "exclude ineligible engagement heads" switch is now on by default
@@ -67,15 +69,22 @@ The labels are already sent to the ranker by default
 [`vm-ranker/scoring/mod.rs`](https://github.com/xai-org/x-algorithm/blob/e7afa63da5c74739873b29ba8eda293a731f5d78/vm-ranker/scoring/mod.rs#L486) checks that a flagged post's score
 equals the full score minus that head's weighted contribution.
 
-For scale, the published default weights in
-[`vm-ranker/params.rs` L3-L27](https://github.com/xai-org/x-algorithm/blob/e7afa63da5c74739873b29ba8eda293a731f5d78/vm-ranker/params.rs#L3-L27) include:
+For scale, this switch lives in the vm-ranker's copy of the weights
+([`vm-ranker/params.rs` L3-L39](https://github.com/xai-org/x-algorithm/blob/e7afa63da5c74739873b29ba8eda293a731f5d78/vm-ranker/params.rs#L3-L39)):
 
 ```rust
 param!(FavoriteWeight, f64, "rust_home_mixer_favorite_weight", 0.5);
 param!(ReplyWeight, f64, "rust_home_mixer_reply_weight", 5.0);
 param!(ClickWeight, f64, "rust_home_mixer_click_weight", 0.3);
 param!(ShareWeight, f64, "rust_home_mixer_share_weight", 2.0);
+param!(ShareViaCopyLinkWeight, f64, "rust_home_mixer_share_via_copy_link_weight", 20.0);
 ```
+
+Those defaults differ from the home-mixer headline values in the
+[baseline entry](2026-12-03-repo-baseline.md) (`favorite` 0.708, `share` 2.118, `click` 0.274;
+see [`home-mixer/params/param.rs`](https://github.com/xai-org/x-algorithm/blob/e7afa63da5c74739873b29ba8eda293a731f5d78/home-mixer/params/param.rs#L484-L525)).
+Reply is 5.0 in both copies. Share-via-copy-link is 20.0 in both, and is the largest published
+weight. This tracker uses the home-mixer numbers as the headline weights.
 
 ### 2. Smaller changes
 
@@ -106,8 +115,9 @@ param!(ShareWeight, f64, "rust_home_mixer_share_weight", 2.0);
 
 - Item 1 is the real change. A post carrying X's `PROMOTES_REPLIES`, `PROMOTES_SHARES` or
   `PROMOTES_CLICKS` safety label no longer gets credit for its predicted replies, shares, or
-  clicks and click dwell in the value model. Since the reply weight (5.0) is the largest published
-  weight, losing it is likely a large drop for a post that leans on replies.
+  clicks and click dwell in the value model. The reply weight is 5.0 in both the vm-ranker and
+  home-mixer copies, so losing that head is likely a large drop for a post that leans on replies.
+  A share-bait flag also drops the copy-link head, which is weighted 20.0 in both copies.
 - The names suggest these labels mark engagement bait ("reply with your…", "RT if…", "click the
   link to see…"). **The repo does not show how or when the labels are assigned**, so which posts get
   flagged is not visible here.
