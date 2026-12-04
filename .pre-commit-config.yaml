@@ -1,0 +1,20 @@
+# Run before you push:  pre-commit run --all-files
+# One-time setup:       pip install pre-commit && pre-commit install
+# Details: CONTRIBUTING.md, "Checks before you push".
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-yaml
+      - id: check-json
+      - id: end-of-file-fixer
+        # LICENSE is the verbatim license text and ends with an extra blank line. Leave it as published.
+        exclude: ^LICENSE$
+      - id: trailing-whitespace
+        # Keep two trailing spaces in Markdown (a hard line break).
+        args: [--markdown-linebreak-ext=md]
+
+  - repo: https://github.com/DavidAnson/markdownlint-cli2
+    rev: v0.24.2
+    hooks:
+      - id: markdownlint-cli2

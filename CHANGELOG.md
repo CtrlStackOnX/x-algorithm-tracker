@@ -9,6 +9,22 @@ This file records changes to the tracker itself: its policies, files, correction
 
 ## [Unreleased]
 
+### Added
+
+- `METHODOLOGY.md`, which explains what the tracker watches, how it reads commits, what counts as ranking-relevant, how claims are pinned to exact lines, how facts, guesses and recommendations are labeled, how review and corrections work, and what the tracker cannot see ([PR 7]).
+- A "Current key weights" table in the README, with the `home-mixer` and `vm-ranker` defaults side by side, each value linked to its exact lines at a pinned upstream commit. The same values are in `latest.json` under a new `weights` field; the existing fields are unchanged ([PR 7]).
+- `.editorconfig`, `.markdownlint.jsonc` and `.pre-commit-config.yaml`, so Markdown, JSON and YAML can be checked locally, and sections in `CONTRIBUTING.md` on running the checks and on semantic line breaks ([PR 7]).
+
+### Changed
+
+- `CONTRIBUTING.md` no longer says the maintainer reviews every entry before it lands on `main`. Entries are published as pull requests with no separate approval step, and are reviewed afterward. The 2026.12.04 notes below carry the older wording ([PR 7]).
+- The pull request checklist has a new item for regenerating the weights table when an upstream weights file changes ([PR 7]).
+
+### Fixed
+
+- The heading in `TEMPLATE.md` was written as `# <Title>`, which GitHub hid as an HTML tag. It now shows as a literal placeholder ([PR 7]).
+- `CODE_OF_CONDUCT.md` had a few doubled blank lines. They are collapsed; the text is unchanged ([PR 7]).
+
 ## [2026.12.04] - 2026-12-04
 
 First release. The repository launched on 2026-12-03 with a baseline entry and published its first change entry on 2026-12-04. This release covers the launch files and the policies, community files, and review process added around them. Two internal test pull requests ([PR 1], [PR 2]) that added and then removed a temporary file are not listed.
@@ -45,3 +61,4 @@ First release. The repository launched on 2026-12-03 with a baseline entry and p
 [PR 4]: https://github.com/CtrlStackOnX/x-algorithm-tracker/pull/4
 [PR 5]: https://github.com/CtrlStackOnX/x-algorithm-tracker/pull/5
 [PR 6]: https://github.com/CtrlStackOnX/x-algorithm-tracker/pull/6
+[PR 7]: https://github.com/CtrlStackOnX/x-algorithm-tracker/pull/7
