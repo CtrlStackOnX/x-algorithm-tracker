@@ -12,4 +12,4 @@ Every claim about the ranking code must link the exact lines at a specific upstr
 
 ## Corrections and pull requests
 
-Corrections are welcome. Open an Issue and include a link to the relevant published code. Pull requests are squash-merged onto `main`.
+Corrections are welcome. Open an Issue and include a link to the relevant published code. See [CORRECTIONS.md](CORRECTIONS.md) for how fixes are made and logged. Pull requests are squash-merged onto `main`.

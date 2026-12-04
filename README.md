@@ -7,6 +7,8 @@ X publishes the code behind its For You feed at
 opening it up. This repo reads the changes and explains the ones that affect ranking, in plain
 words, for small creators and developers.
 
+> **Disclaimer.** This is an unofficial, independent project. It is not affiliated with or endorsed by X Corp. or xAI. It is based on published open-source defaults, which may differ from what runs live. Nothing here is advice.
+
 ## How it works
 
 - It watches two sources:
@@ -27,6 +29,7 @@ words, for small creators and developers.
 README.md          this file, with the Entries index
 TEMPLATE.md        the template every entry follows
 CONTRIBUTING.md    how entries are written and how to send a correction
+CORRECTIONS.md     how errors are reported and the corrections log
 SECURITY.md        how to report a problem
 LICENSE            CC BY 4.0 for writeups in this repo
 latest.json        {"updated", "latest_entry", "upstream_sha"} for cheap change detection
