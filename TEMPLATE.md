@@ -7,9 +7,15 @@ source_links:
 upstream_ref: <full commit sha (repo) or post id (xopensource)>
 compared_to: <previous upstream sha, repo entries only>
 confidence: high            # high | medium | low
+# updates:                  # optional, when an existing entry is corrected
+#   - "Updated YYYY-MM-DD: what changed and why"
 ---
 
 # <Title>
+
+<!-- Optional. Include when an existing entry is corrected.
+Updated YYYY-MM-DD: what changed and why.
+-->
 
 ## What changed
 
