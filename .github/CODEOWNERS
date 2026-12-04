@@ -1,0 +1,4 @@
+# The maintainer reviews every change. This file does not by itself
+# require a review on merge; the repo ruleset does not currently
+# require code owner review.
+* @CtrlStackOnX
