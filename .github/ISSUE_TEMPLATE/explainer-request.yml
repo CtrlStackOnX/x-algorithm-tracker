@@ -1,0 +1,42 @@
+name: Explainer request
+description: Ask for a plain-language explanation of a ranking behavior or a change in the published code.
+title: "[Explainer]: "
+labels: ["explainer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the suggestion. This tracker explains the **published** open-source code in plain words. It cannot promise an answer or a timeline.
+
+        If you found a mistake in an existing entry, use the **Factual correction** form instead.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like explained?
+      description: Describe the ranking behavior, setting, or code change you are curious about.
+    validations:
+      required: true
+  - type: input
+    id: upstream-code
+    attributes:
+      label: Upstream code or commit (optional)
+      description: If you know where it lives, link the exact lines in xai-org/x-algorithm at a full commit SHA.
+      placeholder: "https://github.com/xai-org/x-algorithm/blob/<full-commit-sha>/path/to/file.rs#L10-L20"
+    validations:
+      required: false
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters to you (optional)
+      description: A sentence on what you are trying to do helps the explanation be useful.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Before you submit
+      options:
+        - label: I understand an explainer is a reading of the published code and may not match what runs live.
+          required: true
+        - label: I agree to follow this project's [Code of Conduct](https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/CODE_OF_CONDUCT.md).
+          required: true
