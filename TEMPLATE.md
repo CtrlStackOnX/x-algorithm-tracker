@@ -11,7 +11,7 @@ confidence: high            # high | medium | low
 #   - "Updated YYYY-MM-DD: what changed and why"
 ---
 
-# <Title>
+# \<Title\>
 
 <!-- Optional. Include when an existing entry is corrected.
 Updated YYYY-MM-DD: what changed and why.

@@ -1,0 +1,33 @@
+// markdownlint rules for this repository.
+// Rule reference: https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+// Run locally with: pre-commit run --all-files   (or: npx markdownlint-cli2 "**/*.md")
+{
+  "default": true,
+
+  // Line length is not enforced. New text uses one sentence or clause per line (semantic line breaks).
+  "MD013": false,
+
+  // Allow exactly two trailing spaces (a Markdown hard line break) and flag anything else.
+  "MD009": { "br_spaces": 2, "strict": false },
+
+  // Several entries repeat section names such as "Changed" or "What changed" under different parents.
+  "MD024": { "siblings_only": true },
+
+  // Entries repeat the front matter title as their one top-level heading.
+  // Do not count the front matter title as a second heading.
+  "MD025": { "front_matter_title": "" },
+
+  // Fenced code inside a compact list item may follow its text without a blank line.
+  "MD031": { "list_items": false },
+
+  // Raw HTML is not used in prose. HTML comments, such as the weights-table markers
+  // <!-- weights-table:start -->, are not elements, so this rule allows them.
+  "MD033": { "allowed_elements": [] },
+
+  // One style for lists, emphasis and code, so diffs stay quiet.
+  "MD004": { "style": "dash" },
+  "MD046": { "style": "fenced" },
+  "MD048": { "style": "backtick" },
+  "MD049": { "style": "asterisk" },
+  "MD050": { "style": "asterisk" }
+}

@@ -11,5 +11,6 @@
 - [ ] Facts, guesses, and recommendations are labeled separately
 - [ ] The entry follows TEMPLATE.md
 - [ ] README index and `latest.json` are updated
+- [ ] If either upstream weights file changed, the README weights table and `latest.json` `weights` are regenerated
 - [ ] If this changes the tracker itself rather than adding an entry, `CHANGELOG.md` has a line under Unreleased
 - [ ] If this edits an existing entry, an `Updated YYYY-MM-DD` note is in the entry and the change is logged in CORRECTIONS.md
