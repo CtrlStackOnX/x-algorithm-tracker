@@ -52,6 +52,7 @@ Newest first.
 
 | Date | Source | Title | Link |
 | --- | --- | --- | --- |
+| 2026-12-04 | repo | Posts labeled as reply, share or click bait now lose those predicted signals in ranking | [entries/2026-12-04-repo-engagement-bait-heads-excluded.md](entries/2026-12-04-repo-engagement-bait-heads-excluded.md) |
 | 2026-12-03 | repo | Baseline: how For You ranking works as of commit f8902ae4 | [entries/2026-12-03-repo-baseline.md](entries/2026-12-03-repo-baseline.md) |
 
 ## Disclaimer
