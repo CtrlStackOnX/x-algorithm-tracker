@@ -1,5 +1,6 @@
 ---
 title: "Baseline: how For You ranking works as of commit f8902ae4"
+summary: "Starting point: For You scores each post as a weighted sum of predicted actions, where sends, replies, quotes and follows count far more than likes; posts older than 48 hours are dropped, and a cold-start rule can lift a small account's fresh original post."
 date: 2026-12-03
 source: repo
 source_links:

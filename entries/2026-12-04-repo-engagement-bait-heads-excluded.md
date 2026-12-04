@@ -1,5 +1,6 @@
 ---
 title: "Posts labeled as reply, share or click bait now lose those predicted signals in ranking"
+summary: "A switch that is now on by default removes predicted replies, shares or clicks from the score of a post labeled as reply, share or click bait; posts without those labels are scored as before."
 date: 2026-12-04
 source: repo
 source_links:

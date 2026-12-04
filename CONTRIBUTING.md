@@ -8,7 +8,11 @@ Entries are drafted by an automated watcher that reads new commits in [xai-org/x
 Each entry is published as its own pull request.
 There is no separate approval step before it goes live; the maintainer and readers review published entries afterward, and mistakes are fixed through corrections.
 Every entry should follow [TEMPLATE.md](TEMPLATE.md).
-[METHODOLOGY.md](METHODOLOGY.md) explains the whole process and its limits.
+[METHODOLOGY.md](METHODOLOGY.md) explains the whole process and its limits, [GLOSSARY.md](GLOSSARY.md) defines the terms, and [docs/decisions/](docs/decisions/README.md) records why the tracker is run this way.
+
+Each entry has a one-sentence `summary` in its front matter.
+The pull request that adds an entry also adds an item for it to [`feed.xml`](feed.xml), newest first, using that summary.
+A monthly rollup follows [ROLLUP_TEMPLATE.md](ROLLUP_TEMPLATE.md).
 
 ## Evidence and labeling
 
@@ -25,7 +29,7 @@ Corrections are welcome. Open an Issue with the [Factual correction](https://git
 
 ## Checks before you push
 
-The repository has a few automated checks: file endings and trailing whitespace, JSON and YAML syntax, and Markdown linting with [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2).
+The repository has a few automated checks: file endings and trailing whitespace, JSON, YAML and XML syntax, and Markdown linting with [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2).
 They run through [pre-commit](https://pre-commit.com/).
 GitHub Actions is turned off for this repository, so nothing runs for you on GitHub.
 Run the checks yourself before you push:

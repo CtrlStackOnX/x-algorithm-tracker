@@ -23,13 +23,17 @@ words, for small creators and developers.
   or the post link. My interpretation is always labeled as interpretation.
 - Every entry ends with what to do differently and a confidence level.
 - [METHODOLOGY.md](METHODOLOGY.md) explains all of this in more detail: how commits are read, what counts as ranking-relevant, how claims are pinned to exact lines, and what the tracker cannot see.
+- New to terms like *heads*, *in-network* or *feature switch*? See the [GLOSSARY.md](GLOSSARY.md).
+- At the start of each month, a rollup entry sums up the previous month.
 
 ## Repo layout
 
 ```text
 README.md                this file, with the Entries index and the current key weights
 TEMPLATE.md              the template every entry follows
+ROLLUP_TEMPLATE.md       the template for monthly rollup entries
 METHODOLOGY.md           how the tracker works, and its known limits
+GLOSSARY.md              plain-words definitions of the terms used here
 CHANGELOG.md             changes to the tracker itself (not entries)
 CONTRIBUTING.md          how entries are written, local checks, and how to send a correction
 CORRECTIONS.md           how errors are reported and the corrections log
@@ -39,20 +43,25 @@ CITATION.cff             how to cite this repository
 LICENSE                  CC BY 4.0 for writeups in this repo
 latest.json              {"updated", "latest_entry", "upstream_sha"} for change detection,
                          plus "weights" (the current key weights, for scripts)
+feed.xml                 Atom feed of every entry, newest first
 entries/                 one markdown file per entry
+docs/decisions/          decision records: why the tracker is run the way it is
 .github/                 issue forms, pull request template, CODEOWNERS, social preview
 .editorconfig            editor settings
 .markdownlint.jsonc      Markdown lint rules
 .pre-commit-config.yaml  local checks (see CONTRIBUTING.md)
 ```
 
-Entry file names: `entries/YYYY-MM-DD-<source>-<short-slug>.md`, where `<source>` is `repo` or
-`xopensource`. Each entry starts with YAML front matter (`title`, `date`, `source`, `source_links`,
+Entry file names: `entries/YYYY-MM-DD-<source>-<short-slug>.md`, where `<source>` is `repo`,
+`xopensource` or `rollup`. Each entry starts with YAML front matter (`title`, `summary`, `date`, `source`, `source_links`,
 `upstream_ref`, `compared_to`, `confidence`) and then these sections in order: What changed, Why it
 matters for ranking (interpretation), What to do differently, Confidence.
+Monthly rollups are named `entries/YYYY-MM-DD-rollup-YYYY-MM.md` and follow [ROLLUP_TEMPLATE.md](ROLLUP_TEMPLATE.md).
 
 ## How to follow
 
+- Subscribe to the Atom feed of entries in any feed reader:
+  <https://raw.githubusercontent.com/CtrlStackOnX/x-algorithm-tracker/main/feed.xml>
 - Watch this repo on GitHub (Watch, then Custom, then Pushes), or subscribe to the commit feed:
   <https://github.com/CtrlStackOnX/x-algorithm-tracker/commits/main.atom>
 - To check cheaply from a script, fetch `latest.json` and compare `latest_entry` or

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>X Algorithm Tracker</title>
+  <subtitle>Unofficial tracker of X's open-source For You algorithm: each ranking-relevant change, explained in plain words with links to the exact lines of code.</subtitle>
+  <id>https://github.com/CtrlStackOnX/x-algorithm-tracker</id>
+  <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/CtrlStackOnX/x-algorithm-tracker/main/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker"/>
+  <updated>2026-12-04T13:08:03Z</updated>
+  <author>
+    <name>ctrl_stack</name>
+    <uri>https://github.com/CtrlStackOnX</uri>
+  </author>
+  <rights>Writeups: CC BY 4.0. Quoted code excerpts: Apache License 2.0 (xai-org/x-algorithm).</rights>
+  <entry>
+    <title>Posts labeled as reply, share or click bait now lose those predicted signals in ranking</title>
+    <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-04-repo-engagement-bait-heads-excluded.md"/>
+    <id>https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-04-repo-engagement-bait-heads-excluded.md</id>
+    <published>2026-12-04T06:07:08Z</published>
+    <updated>2026-12-04T13:08:03Z</updated>
+    <summary type="text">A switch that is now on by default removes predicted replies, shares or clicks from the score of a post labeled as reply, share or click bait; posts without those labels are scored as before.</summary>
+    <category term="repo" label="Upstream repository change"/>
+  </entry>
+  <entry>
+    <title>Baseline: how For You ranking works as of commit f8902ae4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-03-repo-baseline.md"/>
+    <id>https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-03-repo-baseline.md</id>
+    <published>2026-12-03T21:58:14Z</published>
+    <updated>2026-12-03T21:58:14Z</updated>
+    <summary type="text">Starting point: For You scores each post as a weighted sum of predicted actions, where sends, replies, quotes and follows count far more than likes; posts older than 48 hours are dropped, and a cold-start rule can lift a small account's fresh original post.</summary>
+    <category term="repo" label="Upstream repository change"/>
+  </entry>
+</feed>
