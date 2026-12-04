@@ -26,6 +26,9 @@ words, for small creators and developers.
 ```
 README.md          this file, with the Entries index
 TEMPLATE.md        the template every entry follows
+CONTRIBUTING.md    how entries are written and how to send a correction
+SECURITY.md        how to report a problem
+LICENSE            CC BY 4.0 for writeups in this repo
 latest.json        {"updated", "latest_entry", "upstream_sha"} for cheap change detection
 entries/           one markdown file per entry
 ```
@@ -63,3 +66,7 @@ what runs in production, and values can differ between experiments and the publi
 treat everything here as a reading of the published code, not a guarantee of how the live feed
 behaves. Code excerpts are short quotes from the Apache-2.0 licensed upstream repository, with
 links to the source.
+
+## License
+
+Writeups in this repository are licensed under [CC BY 4.0](LICENSE). Quoted code excerpts remain under the Apache License 2.0 of the upstream [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) repository.
