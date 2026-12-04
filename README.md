@@ -25,7 +25,7 @@ words, for small creators and developers.
 
 ## Repo layout
 
-```
+```text
 README.md          this file, with the Entries index
 TEMPLATE.md        the template every entry follows
 CHANGELOG.md       changes to the tracker itself (not entries)
