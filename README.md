@@ -81,6 +81,7 @@ Newest first.
 | Date | Source | Title | Link |
 | --- | --- | --- | --- |
 | 2026-12-04 | repo | Posts labeled as reply, share or click bait now lose those predicted signals in ranking | [entries/2026-12-04-repo-engagement-bait-heads-excluded.md](entries/2026-12-04-repo-engagement-bait-heads-excluded.md) |
+| 2026-12-04 | repo | Dec 2-3 release catch-up: replying back is exempt from reply-spam labels, and the engagement-bait path was wired up a day before it was switched on | [entries/2026-12-04-repo-dec-2-3-release-catch-up.md](entries/2026-12-04-repo-dec-2-3-release-catch-up.md) |
 | 2026-12-03 | repo | Baseline: how For You ranking works as of commit f8902ae4 | [entries/2026-12-03-repo-baseline.md](entries/2026-12-03-repo-baseline.md) |
 
 ## Current key weights
