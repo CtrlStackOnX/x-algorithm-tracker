@@ -129,9 +129,10 @@ Sorted by the home-mixer value, highest first.
 
 > **Caveat.**
 > These are published defaults, which may differ from what runs live.
-> Upstream says it runs scripts that set its defaults to the primary production values, and gives `home-mixer/params/param.rs` as its example
+> Upstream says it runs scripts that set its defaults to the primary production values, and names both `home-mixer/params/param.rs` and `vm-ranker/params.rs` as examples
 > ([README L430-L432](https://github.com/xai-org/x-algorithm/blob/e19d150d054046b0df526ebd21ac50d818167626/README.md#L430-L432)).
-> It does not say the same about `vm-ranker/params.rs`, and which copy serves live traffic is unknown.
+> Upstream describes the `vm-ranker` copy as used by the vm-ranker scoring service and the `home-mixer` copy as used by home-mixer's local fallback scorer
+> ([README L368](https://github.com/xai-org/x-algorithm/blob/e19d150d054046b0df526ebd21ac50d818167626/README.md#L368)). Live experiment splits are not in the code.
 > Each weight multiplies a *predicted probability* (or predicted value), not a raw count,
 > as upstream's own comment explains ([`param.rs` L455-L483](https://github.com/xai-org/x-algorithm/blob/e19d150d054046b0df526ebd21ac50d818167626/home-mixer/params/param.rs#L455-L483)),
 > so these numbers cannot be read as "N likes cancel one report".

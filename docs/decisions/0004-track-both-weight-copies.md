@@ -6,6 +6,8 @@ Date: 2026-12-04
 
 Accepted
 
+Updated 2026-12-06: At upstream commit [`e19d150d`](https://github.com/xai-org/x-algorithm/commit/e19d150d054046b0df526ebd21ac50d818167626) the README names both files as synced to the primary production values ([README L432](https://github.com/xai-org/x-algorithm/blob/e19d150d054046b0df526ebd21ac50d818167626/README.md#L432)) and `ComputeValueModel` is on by default. The Context below describes the code as of 2026-12-04. The decision to track both copies stands, since the code still does not show live experiment splits.
+
 ## Context
 
 Upstream defines the ranking weights in two files: `home-mixer/params/param.rs` and `vm-ranker/params.rs`.
