@@ -28,6 +28,7 @@ This file records changes to the tracker itself: its policies, files, correction
 
 ### Fixed
 
+- The weights-table caveat in the README said upstream did not name `vm-ranker/params.rs` as synced to production values. Upstream has named both files since commit `e19d150d`; the caveat now says so, and the fix is logged in `CORRECTIONS.md`.
 - The heading in `TEMPLATE.md` was written as `# <Title>`, which GitHub hid as an HTML tag. It now shows as a literal placeholder ([PR 7]).
 - `CODE_OF_CONDUCT.md` had a few doubled blank lines. They are collapsed; the text is unchanged ([PR 7]).
 

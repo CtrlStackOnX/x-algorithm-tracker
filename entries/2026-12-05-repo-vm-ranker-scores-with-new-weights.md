@@ -21,6 +21,8 @@ ranking-relevant parts are below. Upstream's own README was updated in the same 
 candidates with DPP", and that the weights live in both `vm-ranker/params.rs` and
 `home-mixer/params/param.rs` (the latter "used by `home-mixer`'s local fallback scorer").
 
+Updated 2026-12-06: Added that the same upstream commit changed the README sentence about syncing defaults to "the primary production values" so that it names `vm-ranker/params.rs` as well as `home-mixer/params/param.rs` ([README L432](https://github.com/xai-org/x-algorithm/blob/e19d150d054046b0df526ebd21ac50d818167626/README.md#L432); before: [L432 at e7afa63d](https://github.com/xai-org/x-algorithm/blob/e7afa63da5c74739873b29ba8eda293a731f5d78/README.md#L432)). The README weights-table caveat, which said upstream did not say this about `vm-ranker/params.rs`, was corrected.
+
 ## What changed
 
 ### 1. vm-ranker computes the value-model score by default

@@ -5,7 +5,7 @@
   <id>https://github.com/CtrlStackOnX/x-algorithm-tracker</id>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/CtrlStackOnX/x-algorithm-tracker/main/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker"/>
-  <updated>2026-12-05T18:53:05Z</updated>
+  <updated>2026-12-06T12:32:29Z</updated>
   <author>
     <name>ctrl_stack</name>
     <uri>https://github.com/CtrlStackOnX</uri>
@@ -16,7 +16,7 @@
     <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-05-repo-vm-ranker-scores-with-new-weights.md"/>
     <id>https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-05-repo-vm-ranker-scores-with-new-weights.md</id>
     <published>2026-12-05T18:53:05Z</published>
-    <updated>2026-12-05T18:53:05Z</updated>
+    <updated>2026-12-06T12:32:29Z</updated>
     <summary type="text">vm-ranker now computes the score itself with weights synced to home-mixer (like 0.708, not interested -55.72), turns on per-viewer debiasing, and extends the small unexplored-post bonus to out-of-network posts.</summary>
     <category term="repo" label="Upstream repository change"/>
   </entry>
