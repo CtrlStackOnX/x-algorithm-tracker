@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T04:22:28Z",
-  "latest_entry": "entries/2026-12-07-repo-soft-nsfw-oon-filter-on.md",
-  "upstream_sha": "c0101e4d732a6dd950a7eddcb428405a01565365",
+  "updated": "2026-12-09T08:21:43Z",
+  "latest_entry": "entries/2026-12-09-repo-soft-nsfw-oon-filter-off.md",
+  "upstream_sha": "b69f594d9f89fbf80c45f57fc27737135c07f450",
   "weights": {
-    "as_of_sha": "c0101e4d732a6dd950a7eddcb428405a01565365",
-    "as_of": "2026-12-07",
+    "as_of_sha": "b69f594d9f89fbf80c45f57fc27737135c07f450",
+    "as_of": "2026-12-09",
     "files": {"home-mixer": "home-mixer/params/param.rs", "vm-ranker": "vm-ranker/params.rs"},
     "values": {
       "ShareViaCopyLinkWeight": {"home-mixer": {"value": 20.0, "lines": "L544-L549"}, "vm-ranker": {"value": 20.0, "lines": "L40-L45"}},
