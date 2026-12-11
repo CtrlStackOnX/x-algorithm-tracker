@@ -3,8 +3,8 @@
   "latest_entry": "entries/2026-12-09-repo-content-dedup-on.md",
   "upstream_sha": "26cc435747ccf318aa57aba1aa4d0e2960405f91",
   "weights": {
-    "as_of_sha": "26cc435747ccf318aa57aba1aa4d0e2960405f91",
-    "as_of": "2026-12-09",
+    "as_of_sha": "0045f531483f4797cfba9f326aa1faec5931761d",
+    "as_of": "2026-12-10",
     "files": {"home-mixer": "home-mixer/params/param.rs", "vm-ranker": "vm-ranker/params.rs"},
     "values": {
       "ShareViaCopyLinkWeight": {"home-mixer": {"value": 20.0, "lines": "L544-L549"}, "vm-ranker": {"value": 20.0, "lines": "L40-L45"}},
