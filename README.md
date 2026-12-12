@@ -80,6 +80,7 @@ Newest first.
 
 | Date | Source | Title | Link |
 | --- | --- | --- | --- |
+| 2026-12-12 | repo | Replying under a quote of your post, or in a thread you started, now also skips the reply-spam labels (Dec 5 release catch-up) | [entries/2026-12-12-repo-invited-reply-quote-thread-owner.md](entries/2026-12-12-repo-invited-reply-quote-thread-owner.md) |
 | 2026-12-09 | repo | Duplicate-content check switched on in vm-ranker: repeats of the same post, quote or media are dropped from one feed | [entries/2026-12-09-repo-content-dedup-on.md](entries/2026-12-09-repo-content-dedup-on.md) |
 | 2026-12-09 | repo | Soft-NSFW filter for out-of-network posts is switched back off, two days after it was turned on | [entries/2026-12-09-repo-soft-nsfw-oon-filter-off.md](entries/2026-12-09-repo-soft-nsfw-oon-filter-off.md) |
 | 2026-12-07 | repo | Soft-NSFW posts from accounts you don't follow are now filtered out of For You by default, and a new critic score is wired in but switched off | [entries/2026-12-07-repo-soft-nsfw-oon-filter-on.md](entries/2026-12-07-repo-soft-nsfw-oon-filter-on.md) |
