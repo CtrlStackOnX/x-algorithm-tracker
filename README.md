@@ -80,6 +80,7 @@ Newest first.
 
 | Date | Source | Title | Link |
 | --- | --- | --- | --- |
+| 2026-12-16 | repo | The invited-reply skip now walks up the thread: up to 8 posts, plus the thread's first post | [entries/2026-12-16-repo-invited-reply-ancestor-walk.md](entries/2026-12-16-repo-invited-reply-ancestor-walk.md) |
 | 2026-12-16 | repo | New "predicted time on Home in the next 5 minutes" signal wired into ranking at weight 0, and a same-device "already seen" filter added but off | [entries/2026-12-16-repo-future-time-5m-signal.md](entries/2026-12-16-repo-future-time-5m-signal.md) |
 | 2026-12-14 | repo | Quote weight up from 5 to 7, post-video weight switched on at 25, and "Not interested" penalty raised to -61.8 | [entries/2026-12-14-repo-quote-video-not-interested-weights.md](entries/2026-12-14-repo-quote-video-not-interested-weights.md) |
 | 2026-12-12 | repo | Replying under a quote of your post, or in a thread you started, now also skips the reply-spam labels (Dec 5 release catch-up) | [entries/2026-12-12-repo-invited-reply-quote-thread-owner.md](entries/2026-12-12-repo-invited-reply-quote-thread-owner.md) |
