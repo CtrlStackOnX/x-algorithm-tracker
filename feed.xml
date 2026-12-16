@@ -5,12 +5,21 @@
   <id>https://github.com/CtrlStackOnX/x-algorithm-tracker</id>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/CtrlStackOnX/x-algorithm-tracker/main/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker"/>
-  <updated>2026-12-16T05:36:58Z</updated>
+  <updated>2026-12-16T08:25:22Z</updated>
   <author>
     <name>ctrl_stack</name>
     <uri>https://github.com/CtrlStackOnX</uri>
   </author>
   <rights>Writeups: CC BY 4.0. Quoted code excerpts: Apache License 2.0 (xai-org/x-algorithm).</rights>
+  <entry>
+    <title>The invited-reply skip now walks up the thread: up to 8 posts, plus the thread's first post</title>
+    <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-16-repo-invited-reply-ancestor-walk.md"/>
+    <id>https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-16-repo-invited-reply-ancestor-walk.md</id>
+    <published>2026-12-16T08:25:22Z</published>
+    <updated>2026-12-16T08:25:22Z</updated>
+    <summary type="text">Upstream commit 716b6831 changes the invited-reply check in the abuse-enforcement rules from looking only at the post right above a reply to walking up to 8 posts up the thread and then checking the conversation's first post, so a reply deep in a thread you were tagged in, quoted in, or started can now skip the automatic reply-spam labels.</summary>
+    <category term="repo" label="Upstream repository change"/>
+  </entry>
   <entry>
     <title>New "predicted time on Home in the next 5 minutes" signal wired into ranking at weight 0, and a same-device "already seen" filter added but off</title>
     <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-16-repo-future-time-5m-signal.md"/>
