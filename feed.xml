@@ -5,12 +5,21 @@
   <id>https://github.com/CtrlStackOnX/x-algorithm-tracker</id>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/CtrlStackOnX/x-algorithm-tracker/main/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker"/>
-  <updated>2026-12-15T02:36:57Z</updated>
+  <updated>2026-12-16T05:36:58Z</updated>
   <author>
     <name>ctrl_stack</name>
     <uri>https://github.com/CtrlStackOnX</uri>
   </author>
   <rights>Writeups: CC BY 4.0. Quoted code excerpts: Apache License 2.0 (xai-org/x-algorithm).</rights>
+  <entry>
+    <title>New "predicted time on Home in the next 5 minutes" signal wired into ranking at weight 0, and a same-device "already seen" filter added but off</title>
+    <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-16-repo-future-time-5m-signal.md"/>
+    <id>https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-16-repo-future-time-5m-signal.md</id>
+    <published>2026-12-16T05:36:58Z</published>
+    <updated>2026-12-16T05:36:58Z</updated>
+    <summary type="text">A new ranking signal for how long a post is predicted to keep you on Home over the next 5 minutes is wired in at weight 0.0, so it changes nothing yet. A filter that hides posts already seen on other accounts on the same device is added, off.</summary>
+    <category term="repo" label="Upstream repository change"/>
+  </entry>
   <entry>
     <title>Quote weight up from 5 to 7, post-video weight switched on at 25, and "Not interested" penalty raised to -61.8</title>
     <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-14-repo-quote-video-not-interested-weights.md"/>
