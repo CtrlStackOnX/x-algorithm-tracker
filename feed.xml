@@ -5,12 +5,21 @@
   <id>https://github.com/CtrlStackOnX/x-algorithm-tracker</id>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/CtrlStackOnX/x-algorithm-tracker/main/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker"/>
-  <updated>2026-12-18T05:37:36Z</updated>
+  <updated>2026-12-23T01:46:41Z</updated>
   <author>
     <name>ctrl_stack</name>
     <uri>https://github.com/CtrlStackOnX</uri>
   </author>
   <rights>Writeups: CC BY 4.0. Quoted code excerpts: Apache License 2.0 (xai-org/x-algorithm).</rights>
+  <entry>
+    <title>Six "dormant in-network" weights wired in at 0, video-carousel dedupe broadened, and new filter changes</title>
+    <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-22-repo-dormant-in-network-weights-and-filters.md"/>
+    <id>https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-22-repo-dormant-in-network-weights-and-filters.md</id>
+    <published>2026-12-23T01:46:41Z</published>
+    <updated>2026-12-23T01:46:41Z</updated>
+    <summary type="text">Six dormant in-network weights landed at 0.0, video-carousel topic dedupe broadened from 3 levels to 1, returning users left the new-user engagement filter, and an AU/GB gambling filter plus quote share-bait propagation were wired in.</summary>
+    <category term="repo" label="Upstream repository change"/>
+  </entry>
   <entry>
     <title>"Post unexplored" weight up from 0.015 to 0.02, and pasted videos now inherit video-quality labels</title>
     <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-18-repo-unexplored-weight-and-video-quality.md"/>
