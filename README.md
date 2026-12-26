@@ -80,6 +80,7 @@ Newest first.
 
 | Date | Source | Title | Link |
 | --- | --- | --- | --- |
+| 2026-12-26 | repo | Three video safety filters raised from 64 to 128 likes, and deluxe category reasoning gated at 128 likes | [entries/2026-12-26-repo-video-safety-filter-threshold-128.md](entries/2026-12-26-repo-video-safety-filter-threshold-128.md) |
 | 2026-12-24 | repo | Reply-spam model threshold lowered to 75k followers, and cached posts can now rescore after "Not interested" | [entries/2026-12-24-repo-reply-spam-threshold-and-dont-like-rescore.md](entries/2026-12-24-repo-reply-spam-threshold-and-dont-like-rescore.md) |
 | 2026-12-22 | repo | Six "dormant in-network" weights wired in at 0, video-carousel dedupe broadened, and new filter changes | [entries/2026-12-22-repo-dormant-in-network-weights-and-filters.md](entries/2026-12-22-repo-dormant-in-network-weights-and-filters.md) |
 | 2026-12-18 | repo | "Post unexplored" weight up from 0.015 to 0.02, and pasted videos now inherit video-quality labels | [entries/2026-12-18-repo-unexplored-weight-and-video-quality.md](entries/2026-12-18-repo-unexplored-weight-and-video-quality.md) |

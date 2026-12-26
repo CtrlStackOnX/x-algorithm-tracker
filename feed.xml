@@ -5,12 +5,21 @@
   <id>https://github.com/CtrlStackOnX/x-algorithm-tracker</id>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/CtrlStackOnX/x-algorithm-tracker/main/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker"/>
-  <updated>2026-12-24T08:25:48Z</updated>
+  <updated>2026-12-26T09:39:18Z</updated>
   <author>
     <name>ctrl_stack</name>
     <uri>https://github.com/CtrlStackOnX</uri>
   </author>
   <rights>Writeups: CC BY 4.0. Quoted code excerpts: Apache License 2.0 (xai-org/x-algorithm).</rights>
+  <entry>
+    <title>Three video safety filters raised from 64 to 128 likes, and deluxe category reasoning gated at 128 likes</title>
+    <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-26-repo-video-safety-filter-threshold-128.md"/>
+    <id>https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-26-repo-video-safety-filter-threshold-128.md</id>
+    <published>2026-12-26T09:39:18Z</published>
+    <updated>2026-12-26T09:39:18Z</updated>
+    <summary type="text">In the Dec 24 release (303c941a), three PTOS video safety filters raised their minimum like threshold from 64 to 128 likes, and deluxe PTOS category detection disabled reasoning below 128 likes.</summary>
+    <category term="repo" label="Upstream repository change"/>
+  </entry>
   <entry>
     <title>'Reply-spam model threshold lowered to 75k followers, and cached posts can now rescore after "Not interested"'</title>
     <link rel="alternate" type="text/html" href="https://github.com/CtrlStackOnX/x-algorithm-tracker/blob/main/entries/2026-12-24-repo-reply-spam-threshold-and-dont-like-rescore.md"/>
